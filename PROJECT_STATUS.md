@@ -46,3 +46,10 @@ The source manifest identifies the historical artifacts. This repository review 
 4. When briefing is authorized, load the canonical Growthub Sales Psychology and Production Brief skills and confirm claims, offer, destination, assets and rights. Briefing remains paused.
 
 See [the Twillory comparison](docs/GAP_ANALYSIS.md) and [source manifest](docs/SOURCE_MANIFEST.md).
+
+## Skills added, December 18, 2026
+
+- Added three Jumpspeak skills adapted from the Twillory repo: `jumpspeak-emotional-triggers`, `jumpspeak-customer-personas` and `jumpspeak-ad-account-performance-insights`. Added the emotional trigger check to PROCESS.md and a Skills section to AGENTS.md. Twillory-only material was not copied.
+- The client brain stays in the `jumpspeak-client-brain` Claude skill and is not committed, because this repository is public and the brain holds performance figures and private links.
+- Documentation only. No research, brief, Asana or Meta work was performed.
+- Not mirrored to `BrandonGrowthub/JumpSpeak`; that copy is not reachable from this session.

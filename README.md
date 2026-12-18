@@ -11,7 +11,7 @@ Public client operating repository, patterned after the Twillory creative workfl
 3. [AGENTS.md](AGENTS.md) — instructions for future assistants/operators.
 4. [PROJECT_STATUS.md](PROJECT_STATUS.md) — evidence-based completion and blockers.
 5. [docs/GAP_ANALYSIS.md](docs/GAP_ANALYSIS.md) — gap assessment versus Twillory and recommended next actions.
-6. [docs/SOURCE_MANIFEST.md](docs/SOURCE_MANIFEST.md) — current artifacts and source locations. The [.agents/skills placeholder](.agents/skills/README.md) is reserved for future client-specific skills.
+6. [docs/SOURCE_MANIFEST.md](docs/SOURCE_MANIFEST.md) — current artifacts and source locations. The [.agents/skills folder](.agents/skills/README.md) holds the Jumpspeak emotional triggers, personas and performance insights skills.
 7. [docs/CLIENT_CONFIG.md](docs/CLIENT_CONFIG.md) — approved KPI and client-specific constraints.
 
 ## Current stage

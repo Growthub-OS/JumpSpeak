@@ -15,4 +15,10 @@ Read [WORKFLOW.md](WORKFLOW.md), [PROCESS.md](PROCESS.md), [PROJECT_STATUS.md](P
 9. **State integrity:** keep proposed, approved, briefed, assigned, footage received, produced, approved asset and launched statuses distinct. Never claim a completed handoff based on a proposed plan.
 10. **GitHub governance:** maintain mirrored documentation in `BrandonGrowthub/JumpSpeak` and `Growthub-OS/JumpSpeak` when available, with public visibility as approved. Do not put confidential source files or tokens in these repos.
 
+## Skills
+
+11. **Client brain first:** load the `jumpspeak-client-brain` Claude skill before writing, revising or reviewing any brief, script, hook or concept. It is not stored in this public repo.
+12. **Emotional triggers:** for every brief, edit, iteration, static, hook or headline, apply [Jumpspeak Emotional Triggers](.agents/skills/jumpspeak-emotional-triggers/SKILL.md) before writing and run the [emotional trigger check](PROCESS.md#emotional-trigger-check) on each variant before handoff.
+13. Use [Jumpspeak Customer Personas](.agents/skills/jumpspeak-customer-personas/SKILL.md) for persona work and [Jumpspeak Ad Account Performance Insights](.agents/skills/jumpspeak-ad-account-performance-insights/SKILL.md) for performance readouts.
+
 If a connector lacks an operation, state the precise limitation and prepare a verifiable alternative rather than claiming success. Verify repository contents after writes. Update `PROJECT_STATUS.md` after genuine progress.

@@ -64,6 +64,14 @@ Current snapshot: 24 prioritized concepts / 9 iterations / 15 net-new / 3 hooks 
 
 No creative briefs have been requested for execution as of this documentation. After authorization, read upstream Growthub Sales Psychology and Production Brief skills, validate approved app UI/benefit claims, source media, offer, product vocabulary and destination. For video, scene-by-scene 45–65 second default when the narrative needs it; no arbitrary brevity. Use persuasive CTAs e.g. 'Download the app now' or 'Start speaking' where aligned to approved destination. For carousel, include each card's exact order/text/visual. For static, exact copy/composition. Carry H1/H2/H3 through the plan, brief, handoff and approval. Specify the shared body or control and the expected deliverables per hook. Check that sourcing covers any footage required by all three hooks. Keep creator sourcing and editing separate.
 
+### Emotional trigger check
+
+Apply [Jumpspeak Emotional Triggers](.agents/skills/jumpspeak-emotional-triggers/SKILL.md) to every brief, edit, iteration and static, including a single hook, headline, overlay or voiceover, together with the `jumpspeak-client-brain` Claude skill.
+
+**Before writing**, ask what happened today, what the learner wants to be able to say next and to whom, and which part of the app (talking back, correcting on the spot, real-situation roleplay) makes that possible. Compare plausible motives for the same persona and choose one per execution. Treat inferred motives as hypotheses.
+
+**Before handoff**, hide the notes and review every H1/H2/H3 variant. Can a viewer tell why this person cares, see the app earn the benefit and recognize the payoff mirrored from the hook? If the motive appears only in the strategy or the opening, repair the permitted line or shot. Then run the client brain's CD rules.
+
 ## 8. Asana production handoff — proposed contract pending live validation
 
 Known project URL: https://app.asana.com/1/1201523456501108/project/1218755348246477/list/1218755352963326
